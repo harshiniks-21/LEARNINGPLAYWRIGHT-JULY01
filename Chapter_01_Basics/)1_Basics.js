@@ -9,3 +9,11 @@ var first_Name="Johnn";
 console.log(first_Name);//snake case
 var FirstName="Johnnn";
 console.log(FirstName);//pascal case
+
+//----------variable types---
+let a=1;
+var b=2;
+const c=3.14;
+console.log(a);
+console.log(b);
+console.log(c);
