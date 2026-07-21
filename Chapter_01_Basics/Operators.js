@@ -31,3 +31,10 @@ console.log(c);
 //comparision operator
 // > < >= <= == === != !==
 
+
+
+
+//-------Ternary operator---------
+let age=25;
+let is_Harshini_age=age>=18? "Eligible to vote":"Not Eligible to vote";
+console.log(is_Harshini_age);

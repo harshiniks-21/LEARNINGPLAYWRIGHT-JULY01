@@ -67,3 +67,4 @@ console.log(z1);
         console.log(p);//undefined
         var p=10;   
         console.log(p);//10
+    
