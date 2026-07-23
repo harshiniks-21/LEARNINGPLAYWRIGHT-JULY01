@@ -39,3 +39,29 @@ let retry=0;
         retry++;
     }while(retry<3);
 
+//Practice question
+for(let i=0;i<3;i++)
+{
+    if(i===1) continue;
+    console.log(i);
+    
+}
+//fizz-buzz
+
+let num=101;
+if(num%3===0)
+{
+    console.log("FIZZ");
+}
+else if(num%5===0)
+{
+    console.log("BUZZ");
+}
+else if (num%3===0 && num%5===0)
+{
+     console.log("FIZZ-BUZZ");
+}
+else
+{
+    console.log(num);
+}
